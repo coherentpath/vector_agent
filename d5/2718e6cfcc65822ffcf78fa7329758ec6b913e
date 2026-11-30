@@ -1,0 +1,23 @@
+lib/vector.ex
+  s_c57fbc33bb9e41::t_3729bd9fd241eb 64-68,73
+lib/vector/agent.ex
+  s_c57fbc33bb9e41::t_67eca059254171 114
+test/vector_test.exs
+  s_c57fbc33bb9e41::t_ca0177b3d24722 109-135
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "d52718e6cfcc65822ffcf78fa7329758ec6b913e",
+  "prompts": {},
+  "sessions": {
+    "s_c57fbc33bb9e41": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "c9bab03b-dbe2-4c90-910c-3f860c402385",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "dangisantosh <sdangi@movableink.com>"
+    }
+  }
+}
